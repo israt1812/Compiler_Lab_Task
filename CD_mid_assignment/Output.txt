@@ -1,0 +1,36 @@
+Line 1:
+    int : Keyword
+    main : Keyword
+    { : Punctuation
+
+Line 2:
+    int : Keyword
+    x : Identifier
+    ; : Punctuation
+
+Line 3:
+    = : Operator
+    10 : Numeric Constant
+    ; : Punctuation
+
+Line 4:
+    float : Keyword
+    y : Identifier
+    = : Operator
+    2.5 : Numeric Constant
+    ; : Punctuation
+
+Line 5:
+    cout : Identifier
+    << : Operator
+     Hello World  : String Constant
+    ; : Punctuation
+
+Line 6:
+    return : Keyword
+    0 : Numeric Constant
+    ; : Punctuation
+
+Line 7:
+    } : Punctuation
+

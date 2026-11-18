@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1794968551 source:d:\compiler\mid assignment\cd_mid_assignment\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<sstream>
+
